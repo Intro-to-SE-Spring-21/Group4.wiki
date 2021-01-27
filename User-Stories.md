@@ -1,11 +1,16 @@
 # User Story 1: Login
 
-As a user, I want to be able to login to my account, so I can see my social media page.
-[Core Feature]
-Priority: High
-Risk: High
+As a user, I want to be able to login to my account, so I can see my social media page. 
+
+[Core Feature] 
+
+Priority: High 
+
+Risk: High 
+
 Story Points: 3
-Sub Stories:
+ 
+Sub Stories: 
 
 * As a user, I want to be able to register an account with a unique username and a password.
 * As a user, I want to be able to login using the login page.
