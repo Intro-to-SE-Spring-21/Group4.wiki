@@ -17,6 +17,21 @@ Sub Stories:
 * As a user, I want to taken to the home page after logging in successfully. 
 
 # User Story 2: Posting a "Tweet"
+As a user, I want to be able to post a "tweet" that can be seen by other users. 
+[Core Feature] 
+
+Priority: High 
+
+Risk: Low
+
+Story Points: 3
+
+Sub Stories: 
+
+* As a user, I want to be able to post a message or a picture that can be viewed by other users. 
+* As a user, I want to be able to click a post button that posts the message I created to my homepage. 
+* As a user, I want the homepage to refresh automatically after posting to see the new post. 
+
 
 # User Story 3: Liking a "Tweet"
 
