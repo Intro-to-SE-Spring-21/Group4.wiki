@@ -30,9 +30,23 @@ Sub Stories:
 
 * As a user, I want to be able to post a message or a picture that can be viewed by other users. 
 * As a user, I want to be able to click a post button that posts the message I created to my homepage. 
-* As a user, I want the homepage to refresh automatically after posting to see the new post. 
+* As a user, I want the homepage to refresh automatically after posting to see the new "tweet". 
 
 
 # User Story 3: Liking a "Tweet"
+As a user, I want to be able to like another user's "tweet."
+[Core Feature] 
+
+Priority: Medium
+
+Risk: Low
+
+Story Points: 2
+
+Sub Stories: 
+
+* As a user, I want to be able to click a like button on another user's "tweet."
+* As a user, I want to be able to see the users that like the "tweet."
+* As a user, I want to see the number of likes on the "tweet."
 
 # User Story 4: Following a User
