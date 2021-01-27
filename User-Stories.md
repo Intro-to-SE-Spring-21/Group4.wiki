@@ -18,6 +18,7 @@ Sub Stories:
 
 # User Story 2: Posting a "Tweet"
 As a user, I want to be able to post a "tweet" that can be seen by other users. 
+
 [Core Feature] 
 
 Priority: High 
@@ -35,6 +36,7 @@ Sub Stories:
 
 # User Story 3: Liking a "Tweet"
 As a user, I want to be able to like another user's "tweet."
+
 [Core Feature] 
 
 Priority: Medium
@@ -50,3 +52,17 @@ Sub Stories:
 * As a user, I want to see the number of likes on the "tweet."
 
 # User Story 4: Following a User
+As a user, I want to follow another user.
+
+[Core Feature] 
+
+Priority: Medium
+
+Risk: Low
+
+Story Points: 2
+
+Sub Stories: 
+
+* As a user, I want to be able to click a button to follow a user.
+* As a user, I want to be able to click a button to unfollow a user.
