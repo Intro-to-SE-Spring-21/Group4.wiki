@@ -9,3 +9,9 @@ In the first meeting, we introduced ourselves, discussed features and techniques
 ### January 27, 2021 4:30pm - 5:30pm
 
 In the second meeting, we discussed and created the first draft of the user stories in the wiki pages. In addition, we made some minor changes in the readme.md file.
+
+# Third Meeting
+
+### February 3, 2021 4:30pm - 5:00pm
+
+In the third meeting, we discussed our project description and updated it onto the readme.md file.
