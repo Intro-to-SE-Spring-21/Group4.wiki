@@ -15,3 +15,8 @@ In the second meeting, we discussed and created the first draft of the user stor
 ### February 3, 2021 4:30pm - 5:00pm
 
 In the third meeting, we discussed our project description and updated it onto the readme.md file.
+
+# Fourth Meeting 
+### February 12, 2021 12:50 - 2:10
+
+In the fourth meeting, we created the draft for class and sequence diagrams. We planned for the fifth meeting on February 17 at 4:30 pm.
