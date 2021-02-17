@@ -24,4 +24,4 @@ In the fourth meeting, we created the draft for class and sequence diagrams. We 
 # Fifth Meeting 
 ### February 17, 2021 4:30pm - 6:00pm
 
-In the fifth meeting, we edited our class diagrams, and got Django and Pycharm setup.
+In the fifth meeting, we edited our class diagrams, and got Django and Pycharm setup. We planned for the sixth meeting on February 19 at 2:00pm.
