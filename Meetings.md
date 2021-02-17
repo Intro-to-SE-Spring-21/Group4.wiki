@@ -20,3 +20,8 @@ In the third meeting, we discussed our project description and updated it onto t
 ### February 12, 2021 12:50pm - 2:10pm
 
 In the fourth meeting, we created the draft for class and sequence diagrams. We planned for the fifth meeting on February 17 at 4:30 pm.
+
+# Fifth Meeting 
+### February 17, 2021 4:30pm - 6:00pm
+
+In the fifth meeting, we edited our class diagrams, and got Django and Pycharm setup.
