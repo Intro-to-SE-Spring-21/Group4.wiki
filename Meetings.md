@@ -30,3 +30,8 @@ In the fifth meeting, we edited our class diagrams, and got Django and Pycharm s
 ### February 19, 2021 12:40pm - 4:30pm 
 
 In the sixth meeting, we added the task breakdown on the user stories page. We set up Django and made the front page that redirects to the login page or registration page. Finished coding the base of the registration page. Created a placeholder for the login page. We then planned for the seventh meeting to be on February 24 at 4:30 pm.
+
+# Seventh Meeting 
+### February 24, 2021 4:40pm - 7:30pm
+
+In the seventh meeting, we created the Post table in the database. We also updated the homepage to show the posts on the homepage and created link to the 'create post' page where a user can then create a post. The create page works and users will be able to make a new post. Our eighth meeting will be February 26 at 3:00pm. 
