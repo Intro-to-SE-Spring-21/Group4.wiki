@@ -35,3 +35,8 @@ In the sixth meeting, we added the task breakdown on the user stories page. We s
 ### February 24, 2021 4:40pm - 7:30pm
 
 In the seventh meeting, we created the Post table in the database. We also updated the homepage to show the posts on the homepage and created link to the 'create post' page where a user can then create a post. The create page works and users will be able to make a new post. Our eighth meeting will be February 26 at 3:00pm. 
+
+# Eighth meeting 
+### February 26, 2021 3:00pm - 4:40pm
+
+In the eighth meeting, we integrated Travis ci and implemented the likes feature. We then planned for our next meeting to be at Friday, March 5 at 3:00pm.
