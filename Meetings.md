@@ -40,3 +40,8 @@ In the seventh meeting, we created the Post table in the database. We also updat
 ### February 26, 2021 3:00pm - 4:40pm
 
 In the eighth meeting, we integrated Travis ci and implemented the likes feature. We then planned for our next meeting to be at Friday, March 5 at 3:00pm.
+
+# Ninth meeting 
+### March 5, 2021 3:00pm - 4:00pm
+
+In the ninth meeting, we updated the readme.md and added acceptance testing for our user stories. Created milestones for sprint 4. We then planned our next meeting to be at Wednesday, March 10 at 5:00pm. 
