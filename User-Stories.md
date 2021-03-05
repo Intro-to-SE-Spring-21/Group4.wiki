@@ -17,7 +17,6 @@ Sub Stories:
 * As a user, I want to taken to the home page after logging in successfully.
 
 Task Breakdown:
-[In Progress]
 
 * Create a front page with login/register buttons
 * Create login/register page
@@ -31,7 +30,7 @@ As a user, I want to be able to post a "tweet" that can be seen by other users.
 
 [Core Feature] 
 
-Priority: High 
+Priority: High
 
 Risk: Low
 
@@ -44,7 +43,6 @@ Sub Stories:
 * As a user, I want the homepage to refresh automatically after posting to see the new "tweet". 
 
 Task Breakdown:
-[In Progress]
 
 * Create post button that redirects to a post page
 * Create text box that can take user input
@@ -66,15 +64,16 @@ Story Points: 2
 Sub Stories: 
 
 * As a user, I want to be able to click a like button on another user's "tweet."
-* As a user, I want to be able to see the users that like the "tweet."
 * As a user, I want to see the number of likes on the "tweet."
+* As a user, I want to be able to click an unlike button on another user's "tweet."
 
 Task Breakdown:
-[In Progress]
 
 * Add likes attribute to post model
 * Create button for user to press like
 * Increment like attribute in post model 
+* Create button for user to press unlike
+* Decrement like attribute in post model 
 
 # User Story 4: Following a User
 As a user, I want to follow another user.
@@ -98,3 +97,5 @@ Task Breakdown:
 * Create button to follow a user on their page
 * Create followers attribute for user model
 * Increment followers in the user model database
+* Create button to unfollow a user on their page
+* Decrement followers in the user model database
