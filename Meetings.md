@@ -45,3 +45,8 @@ In the eighth meeting, we integrated Travis ci and implemented the likes feature
 ### March 5, 2021 3:00pm - 4:00pm
 
 In the ninth meeting, we updated the readme.md and added acceptance testing for our user stories. Created milestones for sprint 4. We then planned our next meeting to be at Wednesday, March 10 at 5:00pm. 
+
+# Tenth meeting
+### March 10, 2021 4:30pm - 6:20pm
+
+In the tenth meeting, we created the test plan document and worked on but not finish the profile page. We then planned our next meeting to be at Friday, March 12 at 1:00pm.
