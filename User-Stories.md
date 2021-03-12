@@ -144,8 +144,8 @@ Story Points: 2
 
 Sub stories: 
 
-*As a user, I want to be able to click a button that will bring me to another page to write a comment on the post.
-*As a user, I want to post my comment for anyone looking at the post to see. 
+* As a user, I want to be able to click a button that will bring me to another page to write a comment on the post.
+* As a user, I want to post my comment for anyone looking at the post to see. 
 
 Task Breakdown:
 
@@ -176,21 +176,21 @@ Story Points: 2
 
 Sub stories:
 
-*As a user, I want to be able to search for a user in a search bar. 
-*As a user, I want to be redirected to the user page after finding the user. 
+* As a user, I want to be able to search for a user in a search bar. 
+* As a user, I want to be redirected to the user page after finding the user. 
 
 Task Breakdown:
 
-*Create a search bar for users to input text.
-*Queries the database for inputted text from users. 
-*Redirects to searched user's profile page. 
+* Create a search bar for users to input text.
+* Queries the database for inputted text from users. 
+* Redirects to searched user's profile page. 
 
 Acceptance Testing:
 
-*If a user is logged in, the homepage should have a text line for searching a user. 
-*Upon pressing enter, the page will query the user database using the inputted text. 
-*If the user exist, redirect to the user's profile page.
-*If the user does not exist, tell the user that no one with that name exist.
+* If a user is logged in, the homepage should have a text line for searching a user. 
+* Upon pressing enter, the page will query the user database using the inputted text. 
+* If the user exist, redirect to the user's profile page.
+* If the user does not exist, tell the user that no one with that name exist.
 
 # User story 7: Navigation bar
 As a user, I want to have a navigation bar that allows be search for users and links that will redirect me to home, log out, and profile page. 
@@ -205,16 +205,16 @@ Story Points: 1
 
 Sub stories: 
 
-*As a user, I want to have the links that redirects to the home page, log out, and view my own profile on a navigation bar that is on most pages. 
-*As a user, I want to have the search bar in the middle of the navigation bar while on the home page. 
+* As a user, I want to have the links that redirects to the home page, log out, and view my own profile on a navigation bar that is on most pages. 
+* As a user, I want to have the search bar in the middle of the navigation bar while on the home page. 
 
 Task Breakdown: 
 
-*Create a navigation bar that it is at the top of each page except on the front, log in, registration, and log out page.
-*In the navigation bar, a link will redirect to the home page, log out page, or profile page. 
-*In the navigation bar while on the home page, present the search bar in the middle of the navigation bar. 
+* Create a navigation bar that it is at the top of each page except on the front, log in, registration, and log out page.
+* In the navigation bar, a link will redirect to the home page, log out page, or profile page. 
+* In the navigation bar while on the home page, present the search bar in the middle of the navigation bar. 
 
 Acceptance Testing: 
 
-*If a user is logged in, the navigation should have a link that redirects to the home, log out, and profile page. 
-*If a user is logged in and on the home page, the search bar in the navigation bar should be able to search for users and redirect the searched user page. 
+* If a user is logged in, the navigation should have a link that redirects to the home, log out, and profile page. 
+* If a user is logged in and on the home page, the search bar in the navigation bar should be able to search for users and redirect the searched user page. 
