@@ -50,3 +50,8 @@ In the ninth meeting, we updated the readme.md and added acceptance testing for 
 ### March 10, 2021 4:30pm - 6:20pm
 
 In the tenth meeting, we created the test plan document and worked on but not finish the profile page. We then planned our next meeting to be at Friday, March 12 at 1:00pm.
+
+# Eleventh meeting
+### March 12, 2021 12:30pm - 2:20pm
+
+In the eleventh meeting, we finished work on the profile page and test plan document. We updated the user stories to reflect additional features that are to be implemented and also updated our class diagrams. We then planned our next meeting to be on Sunday, March 14, 2021 at 1:00pm. 
