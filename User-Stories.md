@@ -193,6 +193,7 @@ Acceptance Testing:
 *If the user does not exist, tell the user that no one with that name exist.
 
 # User story 7: Navigation bar
+As a user, I want to have a navigation bar that allows be search for users and links that will redirect me to home, log out, and profile page. 
 
 [Additional Feature]
 
