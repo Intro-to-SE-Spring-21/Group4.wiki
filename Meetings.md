@@ -55,3 +55,7 @@ In the tenth meeting, we created the test plan document and worked on but not fi
 ### March 12, 2021 12:30pm - 2:20pm
 
 In the eleventh meeting, we finished work on the profile page and test plan document. We updated the user stories to reflect additional features that are to be implemented and also updated our class diagrams. We then planned our next meeting to be on Sunday, March 14, 2021 at 1:00pm. 
+
+# Twentieth meeting
+### March 14, 2021 1:00pm - 1:10pm
+In the twentieth meeting, we went over the presentation and who was going to do it. We then planned our next meeting to be at Wednesday, March 17 at 4:30pm.
