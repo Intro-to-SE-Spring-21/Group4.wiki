@@ -58,4 +58,10 @@ In the eleventh meeting, we finished work on the profile page and test plan docu
 
 # Twelfth meeting
 ### March 14, 2021 1:00pm - 1:10pm
+
 In the twelfth meeting, we went over the presentation and who was going to do it. We then planned our next meeting to be at Wednesday, March 17 at 4:30pm.
+
+# Thirteenth meeting
+### March 14, 2021 1:00pm - 1:10pm
+
+In the thirteenth meeting, we changed our code to match the coding conventions for HTML and Python (PEP 8). We also divided up the workload for our additional features. We have agreed that our next meeting with be Wednesday, March 24, at 4:30pm. 
