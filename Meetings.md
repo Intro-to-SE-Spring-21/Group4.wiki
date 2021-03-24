@@ -65,3 +65,8 @@ In the twelfth meeting, we went over the presentation and who was going to do it
 ### March 14, 2021 4:30pm - 5:10pm
 
 In the thirteenth meeting, we changed our code to match the coding conventions for HTML and Python (PEP 8). We also divided up the workload for our additional features. We have agreed that our next meeting with be Wednesday, March 24, at 4:30pm. 
+
+# Fourteenth Meeting 
+### March 24, 2021 4:30pm - 5:20pm
+
+In the fourteenth meeting, we updated the navigation bar to a button that redirects to the profile page of the user. We, also, updated the user story to include searching for post and not just for users. We also updated the profile page to include all the posts for all accounts. 
