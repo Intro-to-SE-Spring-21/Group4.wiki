@@ -164,7 +164,7 @@ Acceptance Testing:
 * Ensure comment is displayed on the post page. 
 
 # User Story 6: Search bar 
-As a user, I want to be able to type in a search bar to find a user. 
+As a user, I want to be able to type in a search bar to find a user or contents in a post. 
 
 [Additional Feature]
 
@@ -177,20 +177,22 @@ Story Points: 2
 Sub stories:
 
 * As a user, I want to be able to search for a user in a search bar. 
+* As a user, I want to be able to search for contents in a post in a search bar. 
 * As a user, I want to be redirected to the user page after finding the user. 
 
 Task Breakdown:
 
 * Create a search bar for users to input text.
 * Queries the database for inputted text from users. 
-* Redirects to searched user's profile page. 
+* Give a link that redirects to searched user's profile page. 
 
 Acceptance Testing:
 
 * If a user is logged in, the homepage should have a text line for searching a user. 
-* Upon pressing enter, the page will query the user database using the inputted text. 
+* Upon pressing enter, the page will query the user and post database using the inputted text. 
 * If the user exist, redirect to the user's profile page.
 * If the user does not exist, tell the user that no one with that name exist.
+* If any posts with the contents of the inputted text exist, output it on the screen. 
 
 # User story 7: Navigation bar
 As a user, I want to have a navigation bar that allows be search for users and links that will redirect me to home, log out, and profile page. 
