@@ -48,6 +48,7 @@ Sub Stories:
 * As a user, I want to be able to post a message that can be viewed by other users. 
 * As a user, I want to be able to click a post button that posts the message I created to my homepage. 
 * As a user, I want the homepage to refresh automatically after posting to see the new "tweet". 
+* As a user, I want to be able to click a delete post button on the post page to delete my post.
 
 Task Breakdown:
 
@@ -56,6 +57,7 @@ Task Breakdown:
 * Create post model for the database
 * Create submit button to save post to database
 * Redirect to home page after submitting
+* Create delete button to delete post from database
 
 Acceptance Testing: 
 
@@ -64,6 +66,9 @@ Acceptance Testing:
 * Upon being directed to this page, the user should be able to input text for their post. 
 * Upon clicking post, the post will be added to the database and the user will be redirected to the homepage. 
 * Ensure post is displayed on the homepage. 
+* If user is logged in and created the post, the post page presents a delete post button.
+* Upon clicking the delete post button, redirect to a page that asks for reconfirmation of deleting the post.
+* Upon clicking delete, the post will be deleted from the database and the user will be redirected to the homepage.
 
 
 # User Story 3: Liking a "Tweet"
