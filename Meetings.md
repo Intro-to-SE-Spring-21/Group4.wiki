@@ -69,4 +69,9 @@ In the thirteenth meeting, we changed our code to match the coding conventions f
 # Fourteenth Meeting 
 ### March 24, 2021 4:30pm - 5:20pm
 
-In the fourteenth meeting, we updated the navigation bar to a button that redirects to the profile page of the user. We, also, updated the user story to include searching for post and not just for users. We also updated the profile page to include all the posts for all accounts. 
+In the fourteenth meeting, we updated the navigation bar to a button that redirects to the profile page of the user. We, also, updated the user story to include searching for post and not just for users. We also updated the profile page to include all the posts for all accounts. We have agreed that our next meeting with be Wednesday, March 31, at 4:30pm. 
+
+# Fifteenth Meeting 
+### March 29, 2021 4:20 - 5:10
+
+In the fifteenth meeting, we went over the demo for lab. We merged everything that we had, updated the user stories, added the following list to the logged in user, and discussed how to do our demo. We are still planning to meet on March 31, at 4:30pm. 
