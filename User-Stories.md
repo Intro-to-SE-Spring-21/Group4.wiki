@@ -220,3 +220,27 @@ Acceptance Testing:
 
 * If a user is logged in, the navigation should have a link that redirects to the home, log out, and profile page. 
 * If a user is logged in and on the home page, the search bar in the navigation bar should be able to search for users and redirect the searched user page. 
+
+# User story 8: Following List
+As a user, I want to have a list of people who I follow on the side of the webpage that allows me to redirect to their profile and check their posts.
+
+[Additional Feature]
+
+Priority: Low
+
+Risk: Low
+
+Story Points: 1
+
+Sub stories: 
+
+* As a user, I want to have the links of people I follow that redirects me to the respected profile.
+
+Task Breakdown: 
+
+* Create a navbar that contains users' URL
+* Display who the user is following
+
+Acceptance Testing: 
+
+* If a user is logged in, the list should be able to display the links to the profile of who the user is following.
